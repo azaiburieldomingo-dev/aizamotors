@@ -162,7 +162,7 @@ const Listing = () => {
 	};
 
 	return (
-		<div className="min-h-screen bg-purple-900 text-white flex flex-col">
+		<div className="min-h-screen bg-gradient-to-br from-sky-900 via-blue-800 to-sky-700 text-white flex flex-col">
 			<NavBar />
 			<div className="py-16 px-6 flex-1 container mx-auto">
 				<div className="flex flex-col md:flex-row items-center justify-between gap-4 mb-8">
@@ -173,9 +173,9 @@ const Listing = () => {
 							placeholder="Search cars..."
 							value={search}
 							onChange={e => setSearch(e.target.value)}
-							className="w-full md:w-72 px-4 py-2 rounded-lg bg-purple-800 text-white border border-purple-700 focus:outline-none focus:ring-2 focus:ring-emerald-400"
+							className="w-full md:w-72 px-4 py-2 rounded-lg bg-sky-800/30 text-sky-100 border border-sky-700 focus:outline-none focus:ring-2 focus:ring-sky-300"
 						/>
-						<select value={"newest"} className="px-3 py-2 rounded-lg bg-purple-800 border border-purple-700 text-white">
+						<select value={"newest"} className="px-3 py-2 rounded-lg bg-sky-800/30 border border-sky-700 text-sky-100">
 							<option value="newest">Newest</option>
 							<option value="price-low">Price: Low to High</option>
 							<option value="price-high">Price: High to Low</option>
@@ -189,7 +189,7 @@ const Listing = () => {
 						</div>
 					</div>
 				)}
-				<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+						<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
 					{paginatedCars.length > 0 ? (
 						paginatedCars.map(car => (
 							<Cards
@@ -215,8 +215,8 @@ const Listing = () => {
 								onClick={() => handlePageChange(page)}
 								className={`px-4 py-2 rounded-full font-bold border transition ${
 									page === currentPage
-										? "bg-emerald-400 text-gray-900 border-emerald-400"
-										: "bg-purple-800 text-white border-purple-700 hover:bg-emerald-300 hover:text-gray-900"
+										? "bg-sky-300 text-sky-900 border-sky-300"
+										: "bg-sky-800/30 text-sky-100 border-sky-700 hover:bg-sky-300 hover:text-sky-900"
 								}`}
 							>
 								{page}
